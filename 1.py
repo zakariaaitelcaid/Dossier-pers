@@ -9,7 +9,7 @@ st.set_page_config(page_title="TP Virtuel CPGE - Titrage Acido-Basique", layout=
 # Bandeau institutionnel supérieur
 st.markdown("""
     <div style="background-color: #1a365d; padding: 15px; border-radius: 8px; margin-bottom: 20px;">
-        <h2 style="color: white; margin: 0; font-size: 20px;">🌟 SCRIPT PRÉPARÉ PAR LE PROFESSEUR : ZAKARIA AIT EL CAID 🌟</h2>
+        <h2 style="color: white; margin: 0; font-size: 20px;">🌟 Script PRÉPARÉ  : Zakaria AIT EL CAID 🌟</h2>
         <p style="color: #90cdf4; margin: 5px 0 0 0; font-size: 14px; font-style: italic;">
             Professor  | Researcher in Materials Science | Casablanca, Morocco | +212 6 79 89 54 14
         </p>
